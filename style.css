@@ -19,7 +19,7 @@ nav button{opacity:.62;position:relative;padding:11px 0}
 nav button[aria-current],nav button:hover{opacity:1}
 nav button[aria-current]:after{content:'';position:absolute;bottom:2px;left:0;right:0;height:2px;background:var(--ink)}
 #studio,#save{font-size:14px;gap:12px;color:white;background:var(--ink);border-radius:50px;padding:14px 23px}
-h1{position:absolute;top:15%;width:100%;left:-.7%;text-align:center;letter-spacing:-.092em;font:800 min(21.1vw,34vh)/1 Manrope,Arial,sans-serif;letter-spacing:-.092em;white-space:nowrap;margin:0;transition:transform .66s cubic-bezier(.76,0,.24,1),opacity .4s}
+h1{position:absolute;top:15%;width:100%;left:-.7%;text-align:center;letter-spacing:-.092em;font:800 min(21.1vw,34vh)/1 Manrope,Arial,sans-serif;letter-spacing:-.084em;word-spacing:.04em;white-space:nowrap;margin:0;transition:transform .66s cubic-bezier(.76,0,.24,1),opacity .4s}
 main:not([data-step="0"]) h1,.studio h1{opacity:0;transform:translateY(-90%) scale(.8)}
 #stage,#stage canvas,#flash,#booth{position:absolute;inset:0;width:100%;height:100%}
 #stage{touch-action:none;cursor:grab}
@@ -64,7 +64,7 @@ dialog div{display:flex;align-items:center;justify-content:space-between;padding
 @media(max-aspect-ratio:4/5),(max-width:680px) and (orientation:portrait){
  :root{--pad:6vw}
  header{top:3%}nav{top:calc(100% + 12px);font-size:14px;gap:27px}
- h1{top:22%;font-size:22vw}
+ h1{top:22%;font-size:21vw}
  footer{bottom:5%}#reset{bottom:95px}#advance i{width:40px;height:40px}#advance span{font-size:13px}#finishes{flex-direction:column;align-items:start;gap:10px}#finish{font-size:12px}
  section{top:auto;bottom:16%;width:88%;max-width:none;transform:none}
  h2{font-size:min(8vw,4.5vh);margin:8px 0}h2 br{display:none}h2 br:after{content:' '}

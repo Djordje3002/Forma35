@@ -91,7 +91,7 @@ instances(cameraBody,new T.CylinderGeometry(.031,.031,2.04,12),dark,12,(o,i)=>{
   o.position.set(-2.68+i*.066,-.31,.815);
 });
 box(cameraBody,dark,.105,2.14,.055,-1.67,-.31,.663,.024);
-decal(cameraBody,ink,'forma',1.43,.5,-1.85,1.246,.68);
+decal(cameraBody,ink,'forma',1.86,.43,-1.85,1.246,.68);
 decal(cameraBody,ink,'F 3 5',.65,.245,-1.141,.53,.674);
 decal(cameraBody,ink,'AUTO',.78,.14,2.126,-1.157,.672);
 barrel(cameraBody,black,.235,.076,-1.13,-.07,.67);
@@ -284,14 +284,14 @@ function frame(now){
   const mode=studio?0:step;
   const enter=reduced.matches?1:1-Math.pow(1-clamp((now-start)/1700,0,1),4);
   const float=reduced.matches||pan||studio?0:Math.sin(clock*1.03);
-  const targetWidth=mobile?[.805,.86,.76][mode]:[.485,.504,.456][mode];
+  const targetWidth=mobile?[.87,.86,.76][mode]:[.485,.504,.456][mode];
   const targetHeight=mobile?[.365,.263,.255][mode]:[.51,.53,.53][mode];
   const maxW=[6.52,8.32,6.48][mode];
   const projected=Math.min(targetWidth*width/maxW,targetHeight*height/4.14);
   const scale=projected*(2*eye.position.z*Math.tan(eye.fov*pi/360))/height;
   viewScale+=(scale-viewScale)*(now-start<80?1:k);
   viewX+=((mobile||!mode?.5:[0,.66,.678][mode])-viewX)*k;
-  viewY+=((studio?.47:mobile?[.519,.391,.376][mode]:[.561,.493,.5][mode])-viewY)*k;
+  viewY+=((studio?.47:mobile?[.498,.391,.376][mode]:[.576,.493,.5][mode])-viewY)*k;
   eye.setViewOffset(width,height,(.5-viewX)*width,(.5-viewY)*height,width,height);
   open+=((mode===1?Number($('#explode').value)/100:0)-open)*k;
   optics.forEach((g,i)=>{
@@ -302,7 +302,7 @@ function frame(now){
   travel*=1-k*.68;
   rx+=([.24,.225,.185][mode]+elevation-rx)*k;
   ry+=([-.421,1.11,pi+.31][mode]+rotation-ry)*k;
-  rz+=([.145,-.155,-.092][mode]-rz)*k;
+  rz+=([.205,-.155,-.092][mode]-rz)*k;
   assembly.rotation.set(rx+float*.028,ry+travel+(1-enter)*4.28,rz+(1-enter)*.62,'ZXY');
   assembly.position.y=(.066*float-.64*(1-enter))*viewScale;
   assembly.scale.setScalar(viewScale*(.38+.62*enter)*(1-Math.abs(travel)/tau*.32));
