@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Forma® — F35 compact camera</title>
+ <meta name="description" content="Spin, take apart and photograph the F35. A hands-on 3D study of a pocket film camera.">
+ <meta name="theme-color" content="#ffc739"><link rel="icon" href="mark.svg">
+ <link rel="stylesheet" href="style.css">
+ <script defer src="three.min.js"></script><script defer src="camera.js"></script>
+</head>
+<body>
+ <main data-step="0">
+  <header>
+    <button id="brand" aria-label="Forma home"><img src="mark.svg" alt="">forma<sup>®</sup></button>
+    <nav aria-label="Camera views">
+     <button aria-current="page">Overview</button><button>Anatomy</button><button>Specs</button>
+    </nav>
+    <button id="studio"><svg viewBox="0 0 24 24"><path d="M8 5 10 2h4l2 3h5a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4.6"/></svg> Photo booth</button>
+  </header>
+  <h1>Forma 35</h1>
+  <div class="shadow"></div>
+  <div id="stage" aria-label="A 3D camera. Drag to rotate or use the left and right keys."></div>
+  <div id="annotations" aria-live="polite"></div>
+  <section id="parts" hidden>
+   <div class="stamp">02 / Lens anatomy</div>
+   <h2>Inside <br>the glass.</h2>
+   <p>Slide the lens apart, from the front element to the film gate.</p>
+   <label for="explode">Separation <output>85%</output></label><input type="range" id="explode" value="85" min="0" max="100">
+  </section>
+  <section id="specs" hidden>
+   <div class="stamp">03 / Tech specs</div>
+   <h2>Pocket size. <br>Full frame.</h2>
+   <dl><div><dt>Film</dt><dd>35 mm / 135</dd></div><div><dt>Lens</dt><dd>38 mm ƒ/2.8</dd></div><div><dt>Shutter</dt><dd>1 s – 1/500 s</dd></div><div><dt>Body</dt><dd>112 × 66 × 42 mm</dd></div><div><dt>Weight</dt><dd>246 g</dd></div></dl>
+  </section>
+  <footer>
+   <div id="finishes">
+    <div id="colors" role="group" aria-label="Camera finish">
+      <button style="--chip:#eee7d8" aria-pressed="true" aria-label="Oat"></button>
+      <button style="--chip:#303032" aria-pressed="false" aria-label="Graphite"></button>
+      <button style="--chip:#fa4b23" aria-pressed="false" aria-label="Persimmon"></button>
+    </div>
+    <span id="finish">Oat</span>
+   </div>
+   <button id="reset" title="Reset camera angle">
+    <svg viewBox="0 0 32 24"><path d="M21 4c6 .8 10 3.2 10 6s-6.7 6.2-15 6.2S1 13.4 1 10c0-2.8 4-5.2 10-6M11 12l5 4-5 4"/></svg>
+    <span>Drag to spin</span>
+   </button>
+   <button id="advance"><span>Explore parts</span><i><svg viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></i></button>
+  </footer>
+  <div id="booth" hidden>
+   <div class="frame"></div><button id="leave" aria-label="Exit photo booth">×</button>
+   <div class="record"><i></i> Studio mode</div>
+   <button id="shutter" aria-label="Capture camera portrait"></button>
+   <p>Spin the camera and press the shutter</p>
+  </div>
+  <div id="flash"></div>
+  <dialog>
+   <img id="print" alt="Your portrait of the Forma 35">
+   <div><button id="retake">Retake</button><a id="save" download="forma-35.png">Save PNG ↓</a></div>
+  </dialog>
+ </main>
+</body>
+</html>
