@@ -1,10 +1,16 @@
-# Forma 35
+<h1 align="center">Forma 35</h1>
 
-[**Open the 3D camera ↗**](https://djordje3002.github.io/Forma35/) · Product design · Three.js · Instant PNG portraits
+<p align="center">Take apart a pocket camera, change its finish and make a studio portrait of the model.</p>
+
+<p align="center"><a href="https://djordje3002.github.io/Forma35/"><strong>Open the 3D camera ↗</strong></a> &nbsp; · &nbsp; Three.js · Product design · PNG export</p>
 
 [![Oat Forma 35 with a ribbed grip, a red shutter button and a coated glass lens](https://github.com/user-attachments/assets/fa16cbb4-ae1c-4ca6-9485-604bfc36a9ce)](https://djordje3002.github.io/Forma35/)
 
-A pocket film camera you can take apart in the browser. The F35 is an original product concept. The geometry, label artwork, glass highlights and studio layout are all generated in code.
+## Look down the optical axis
+
+In **Anatomy**, turn the camera sideways and separate the lens. Five groups slide apart along the same axis. Turn it back toward you to see why the rings line up when the lens closes.
+
+The F35 is a fictional camera. Code generates the body, labels, glass highlights and studio setup. The photo booth captures the model locally without using your webcam.
 
 ## Take a look around
 
@@ -58,3 +64,5 @@ To add a finish, extend the `finishes` array and add the matching button to `#co
 ## Credits
 
 Created for [Djordje3002](https://github.com/Djordje3002). The WebGL renderer uses [Three.js](https://threejs.org/) and the interface uses Manrope. The [third-party notices](THIRD-PARTY.txt) contain their license terms. Screenshots were captured from the live demo.
+
+[Open the 3D camera ↗](https://djordje3002.github.io/Forma35/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
